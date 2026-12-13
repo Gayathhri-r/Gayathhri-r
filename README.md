@@ -2,10 +2,13 @@
 🔭 Senior SDET & AI Driven QA Automation Engineer with 9+ years of experience in financial services and enterprise platforms<br>
 🌱 Architecting agentic AI testing workflows with Claude, Model Context Protocol (Jira, GitHub, Playwright MCP) & GitHub Copilot<br>
 ⚡ Specializing in Cypress, Playwright, Cucumber BDD, API contract validation, Docker & GitHub Actions CI/CD<br>
-📫 Connect with me on LinkedIn for Senior SDET and QA Automation opportunities
+📫 Connect with me on LinkedIn or email for Senior SDET and QA Automation opportunities
 
 ## 🌐 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Gayathhri-r) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gayathhri.r@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Gayathhri-r) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gayathhri.v@gmail.com)
+
+* **LinkedIn:** [linkedin.com/in/Gayathhri-r](https://www.linkedin.com/in/Gayathhri-r)
+* **Email:** `gayathhri.v@gmail.com`
 
 # 💻 Tech Stack
 
