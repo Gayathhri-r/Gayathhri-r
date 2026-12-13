@@ -10,6 +10,14 @@
 * **LinkedIn:** [linkedin.com/in/Gayathhri-r](https://www.linkedin.com/in/Gayathhri-r)
 * **Email:** `gayathhri.v@gmail.com`
 
+## 🚀 Featured Automation Frameworks
+
+| Repository | Stack & Focus | Key Engineering Highlights |
+| :--- | :--- | :--- |
+| [**mcp-playwright-qa-agent**](https://github.com/Gayathhri-r/mcp-playwright-qa-agent) | `Playwright` • `Claude MCP` • `Python` • `GitHub Actions` | Agentic QA workflow ingesting acceptance criteria, enforcing JSON schema guardrails, and generating BDD tests |
+| [**cypress-bdd-resilient-framework**](https://github.com/Gayathhri-r/cypress-bdd-resilient-framework) | `Cypress` • `JavaScript` • `Cucumber BDD` • `Docker` | Multi-role permission matrix, `cy.intercept()` network isolation, and fail-fast auth smoke gate |
+| [**api-contract-newman-restassured**](https://github.com/Gayathhri-r/api-contract-newman-restassured) | `Postman CLI` • `Newman` • `REST Assured` • `Swagger` | OpenAPI schema validation paired with HTMLextra reporting in scheduled CI pipelines |
+
 # 💻 Tech Stack
 
 **Test Automation & BDD**
